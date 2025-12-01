@@ -1,0 +1,7 @@
+{
+  "name": "PBR Christmas Tree & Hand Gestures",
+  "description": "A hyper-realistic 3D Christmas tree using React Three Fiber with PBR materials, SSAO/Bloom effects, and real-time hand gesture control via MediaPipe.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
